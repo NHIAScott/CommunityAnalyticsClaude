@@ -1,0 +1,592 @@
+facility_id,facility_name,facility_type,region,district,beds,staff_count,nhia_credentialed,latitude,longitude
+FAC-1000,Accra Metropolitan CHPS Compound 1000,CHPS Compound,Greater Accra,Accra Metropolitan,0,118,Yes,9.4029,0.5359
+FAC-1001,Accra Metropolitan CHPS Compound 1001,CHPS Compound,Greater Accra,Accra Metropolitan,0,139,Yes,5.477,-3.2782
+FAC-1002,Accra Metropolitan Clinic 1002,Clinic,Greater Accra,Accra Metropolitan,0,44,No,8.4839,-0.8766
+FAC-1003,Accra Metropolitan Hospital 1003,Hospital,Greater Accra,Accra Metropolitan,58,25,Yes,10.6576,-2.4018
+FAC-1004,Accra Metropolitan CHPS Compound 1004,CHPS Compound,Greater Accra,Accra Metropolitan,0,159,No,5.7313,0.1395
+FAC-1005,Accra Metropolitan Health Centre 1005,Health Centre,Greater Accra,Accra Metropolitan,0,233,No,6.8736,-1.7575
+FAC-1006,Accra Metropolitan Polyclinic 1006,Polyclinic,Greater Accra,Accra Metropolitan,43,171,Yes,5.9159,-0.4581
+FAC-1007,Accra Metropolitan Health Centre 1007,Health Centre,Greater Accra,Accra Metropolitan,0,97,No,9.4539,1.027
+FAC-1008,Accra Metropolitan Polyclinic 1008,Polyclinic,Greater Accra,Accra Metropolitan,154,195,Yes,8.4955,-2.8876
+FAC-1009,Accra Metropolitan Clinic 1009,Clinic,Greater Accra,Accra Metropolitan,0,270,No,8.1638,0.1558
+FAC-1010,Tema Metropolitan Clinic 1010,Clinic,Greater Accra,Tema Metropolitan,0,199,Yes,8.483,-2.7081
+FAC-1011,Tema Metropolitan Hospital 1011,Hospital,Greater Accra,Tema Metropolitan,167,272,No,10.8934,0.3783
+FAC-1012,Tema Metropolitan CHPS Compound 1012,CHPS Compound,Greater Accra,Tema Metropolitan,0,100,No,5.8348,-1.2879
+FAC-1013,Tema Metropolitan CHPS Compound 1013,CHPS Compound,Greater Accra,Tema Metropolitan,0,44,No,9.0452,-1.2158
+FAC-1014,Tema Metropolitan Hospital 1014,Hospital,Greater Accra,Tema Metropolitan,79,91,Yes,8.1705,0.8725
+FAC-1015,Tema Metropolitan Hospital 1015,Hospital,Greater Accra,Tema Metropolitan,131,135,Yes,7.9427,-2.4017
+FAC-1016,Tema Metropolitan Health Centre 1016,Health Centre,Greater Accra,Tema Metropolitan,0,298,Yes,5.0691,-2.0506
+FAC-1017,Tema Metropolitan Clinic 1017,Clinic,Greater Accra,Tema Metropolitan,0,162,Yes,9.7603,-1.7159
+FAC-1018,Ga East Health Centre 1018,Health Centre,Greater Accra,Ga East,0,147,Yes,6.4892,-3.0333
+FAC-1019,Ga East Clinic 1019,Clinic,Greater Accra,Ga East,0,275,Yes,6.3632,-1.7563
+FAC-1020,Ga East Health Centre 1020,Health Centre,Greater Accra,Ga East,0,52,Yes,10.4808,-0.0239
+FAC-1021,Ga East Polyclinic 1021,Polyclinic,Greater Accra,Ga East,92,214,Yes,5.1305,0.0155
+FAC-1022,Ga East Health Centre 1022,Health Centre,Greater Accra,Ga East,0,43,No,6.2772,0.3127
+FAC-1023,Ga East Clinic 1023,Clinic,Greater Accra,Ga East,0,274,Yes,6.9372,-0.2829
+FAC-1024,Ga East Hospital 1024,Hospital,Greater Accra,Ga East,71,249,No,8.6897,-1.5789
+FAC-1025,Ga East Clinic 1025,Clinic,Greater Accra,Ga East,0,74,Yes,9.2216,-0.4605
+FAC-1026,Ga East Polyclinic 1026,Polyclinic,Greater Accra,Ga East,8,9,No,10.1932,-2.5521
+FAC-1027,Ga East Clinic 1027,Clinic,Greater Accra,Ga East,0,101,Yes,10.5795,-1.6205
+FAC-1028,Ga West Clinic 1028,Clinic,Greater Accra,Ga West,0,178,Yes,6.8293,0.519
+FAC-1029,Ga West Polyclinic 1029,Polyclinic,Greater Accra,Ga West,86,289,Yes,6.7293,-2.9114
+FAC-1030,Ga West Health Centre 1030,Health Centre,Greater Accra,Ga West,0,260,No,5.5442,0.8766
+FAC-1031,Ga West Polyclinic 1031,Polyclinic,Greater Accra,Ga West,134,194,Yes,4.9469,-2.2601
+FAC-1032,Ga West CHPS Compound 1032,CHPS Compound,Greater Accra,Ga West,0,53,Yes,4.8431,-0.0524
+FAC-1033,Ga West Hospital 1033,Hospital,Greater Accra,Ga West,132,217,Yes,10.6324,-3.0139
+FAC-1034,Ga West Polyclinic 1034,Polyclinic,Greater Accra,Ga West,84,117,Yes,4.9844,-1.2413
+FAC-1035,La Dade Kotopon Health Centre 1035,Health Centre,Greater Accra,La Dade Kotopon,0,238,Yes,5.1685,-0.9418
+FAC-1036,La Dade Kotopon Health Centre 1036,Health Centre,Greater Accra,La Dade Kotopon,0,14,No,8.9001,-3.0359
+FAC-1037,La Dade Kotopon Clinic 1037,Clinic,Greater Accra,La Dade Kotopon,0,50,No,8.4117,0.3992
+FAC-1038,La Dade Kotopon Health Centre 1038,Health Centre,Greater Accra,La Dade Kotopon,0,54,Yes,10.4254,-1.369
+FAC-1039,La Dade Kotopon Polyclinic 1039,Polyclinic,Greater Accra,La Dade Kotopon,47,35,Yes,8.417,0.0987
+FAC-1040,La Dade Kotopon CHPS Compound 1040,CHPS Compound,Greater Accra,La Dade Kotopon,0,118,No,7.9025,0.1788
+FAC-1041,La Dade Kotopon Health Centre 1041,Health Centre,Greater Accra,La Dade Kotopon,0,109,Yes,10.9148,0.4254
+FAC-1042,La Dade Kotopon Health Centre 1042,Health Centre,Greater Accra,La Dade Kotopon,0,281,Yes,7.917,-1.4024
+FAC-1043,La Dade Kotopon Health Centre 1043,Health Centre,Greater Accra,La Dade Kotopon,0,63,Yes,8.8528,-2.6963
+FAC-1044,La Dade Kotopon Hospital 1044,Hospital,Greater Accra,La Dade Kotopon,153,127,No,7.324,0.1742
+FAC-1045,La Dade Kotopon Hospital 1045,Hospital,Greater Accra,La Dade Kotopon,173,285,Yes,9.0252,0.7588
+FAC-1046,La Dade Kotopon Clinic 1046,Clinic,Greater Accra,La Dade Kotopon,0,20,Yes,9.9348,-0.1596
+FAC-1047,Kumasi Metropolitan Hospital 1047,Hospital,Ashanti,Kumasi Metropolitan,143,201,No,5.3343,0.5548
+FAC-1048,Kumasi Metropolitan Hospital 1048,Hospital,Ashanti,Kumasi Metropolitan,130,54,Yes,7.9507,-2.6227
+FAC-1049,Kumasi Metropolitan Clinic 1049,Clinic,Ashanti,Kumasi Metropolitan,0,221,No,5.8944,-2.0438
+FAC-1050,Kumasi Metropolitan Hospital 1050,Hospital,Ashanti,Kumasi Metropolitan,129,208,Yes,9.3363,-2.6051
+FAC-1051,Kumasi Metropolitan Clinic 1051,Clinic,Ashanti,Kumasi Metropolitan,0,82,Yes,5.0033,-1.762
+FAC-1052,Obuasi Municipal Health Centre 1052,Health Centre,Ashanti,Obuasi Municipal,0,258,Yes,5.359,-0.6974
+FAC-1053,Obuasi Municipal CHPS Compound 1053,CHPS Compound,Ashanti,Obuasi Municipal,0,98,No,8.8229,-2.1028
+FAC-1054,Obuasi Municipal Hospital 1054,Hospital,Ashanti,Obuasi Municipal,95,33,Yes,10.3618,0.8135
+FAC-1055,Obuasi Municipal Polyclinic 1055,Polyclinic,Ashanti,Obuasi Municipal,173,238,Yes,7.6752,-1.1703
+FAC-1056,Obuasi Municipal Health Centre 1056,Health Centre,Ashanti,Obuasi Municipal,0,37,Yes,5.539,-2.9545
+FAC-1057,Obuasi Municipal Hospital 1057,Hospital,Ashanti,Obuasi Municipal,82,264,No,6.0567,-2.8241
+FAC-1058,Ejisu Health Centre 1058,Health Centre,Ashanti,Ejisu,0,178,Yes,7.4439,-2.678
+FAC-1059,Ejisu Hospital 1059,Hospital,Ashanti,Ejisu,187,183,Yes,7.9599,-1.3384
+FAC-1060,Ejisu Health Centre 1060,Health Centre,Ashanti,Ejisu,0,289,No,7.582,-1.4155
+FAC-1061,Ejisu Polyclinic 1061,Polyclinic,Ashanti,Ejisu,78,28,No,9.5096,-3.1271
+FAC-1062,Asante Akim North Clinic 1062,Clinic,Ashanti,Asante Akim North,0,215,Yes,10.338,1.0323
+FAC-1063,Asante Akim North Polyclinic 1063,Polyclinic,Ashanti,Asante Akim North,111,201,No,5.6189,-1.8259
+FAC-1064,Asante Akim North Clinic 1064,Clinic,Ashanti,Asante Akim North,0,21,No,8.6038,-3.2642
+FAC-1065,Asante Akim North Polyclinic 1065,Polyclinic,Ashanti,Asante Akim North,169,176,Yes,10.9989,-1.2719
+FAC-1066,Asante Akim North Polyclinic 1066,Polyclinic,Ashanti,Asante Akim North,181,263,Yes,7.685,-1.5434
+FAC-1067,Asante Akim North Health Centre 1067,Health Centre,Ashanti,Asante Akim North,0,110,Yes,8.9402,0.8436
+FAC-1068,Asante Akim North CHPS Compound 1068,CHPS Compound,Ashanti,Asante Akim North,0,104,No,5.0119,-3.0966
+FAC-1069,Asante Akim North Polyclinic 1069,Polyclinic,Ashanti,Asante Akim North,82,78,Yes,5.0175,-2.0522
+FAC-1070,Asante Akim North Clinic 1070,Clinic,Ashanti,Asante Akim North,0,24,No,6.1133,-0.4483
+FAC-1071,Asante Akim North Hospital 1071,Hospital,Ashanti,Asante Akim North,171,16,Yes,6.4743,-1.856
+FAC-1072,Mampong Municipal Hospital 1072,Hospital,Ashanti,Mampong Municipal,16,172,Yes,7.8367,-0.1359
+FAC-1073,Mampong Municipal Health Centre 1073,Health Centre,Ashanti,Mampong Municipal,0,159,Yes,10.3913,-1.7098
+FAC-1074,Mampong Municipal Health Centre 1074,Health Centre,Ashanti,Mampong Municipal,0,300,No,9.7549,0.4925
+FAC-1075,Mampong Municipal CHPS Compound 1075,CHPS Compound,Ashanti,Mampong Municipal,0,224,Yes,9.7997,-2.2662
+FAC-1076,Mampong Municipal Hospital 1076,Hospital,Ashanti,Mampong Municipal,171,209,No,9.1137,-2.9546
+FAC-1077,Mampong Municipal Health Centre 1077,Health Centre,Ashanti,Mampong Municipal,0,72,Yes,5.554,-2.8213
+FAC-1078,Mampong Municipal Health Centre 1078,Health Centre,Ashanti,Mampong Municipal,0,249,Yes,7.0904,-2.5963
+FAC-1079,Mampong Municipal Hospital 1079,Hospital,Ashanti,Mampong Municipal,11,118,No,8.6458,-0.2078
+FAC-1080,Mampong Municipal Polyclinic 1080,Polyclinic,Ashanti,Mampong Municipal,82,96,Yes,7.4495,-2.3545
+FAC-1081,Sekondi-Takoradi Metro Health Centre 1081,Health Centre,Western,Sekondi-Takoradi Metro,0,175,Yes,9.418,0.8562
+FAC-1082,Sekondi-Takoradi Metro Hospital 1082,Hospital,Western,Sekondi-Takoradi Metro,20,170,No,7.4555,1.1601
+FAC-1083,Sekondi-Takoradi Metro Hospital 1083,Hospital,Western,Sekondi-Takoradi Metro,148,296,No,5.7686,0.2635
+FAC-1084,Sekondi-Takoradi Metro Hospital 1084,Hospital,Western,Sekondi-Takoradi Metro,4,227,No,11.082,-2.9755
+FAC-1085,Sekondi-Takoradi Metro CHPS Compound 1085,CHPS Compound,Western,Sekondi-Takoradi Metro,0,111,Yes,9.6814,-0.7175
+FAC-1086,Sekondi-Takoradi Metro Health Centre 1086,Health Centre,Western,Sekondi-Takoradi Metro,0,170,Yes,9.3219,-2.4728
+FAC-1087,Sekondi-Takoradi Metro Hospital 1087,Hospital,Western,Sekondi-Takoradi Metro,114,107,Yes,6.3285,-1.2605
+FAC-1088,Sekondi-Takoradi Metro Health Centre 1088,Health Centre,Western,Sekondi-Takoradi Metro,0,253,Yes,8.7187,0.9453
+FAC-1089,Sekondi-Takoradi Metro Polyclinic 1089,Polyclinic,Western,Sekondi-Takoradi Metro,9,235,Yes,8.6009,-2.3696
+FAC-1090,Ahanta West CHPS Compound 1090,CHPS Compound,Western,Ahanta West,0,221,No,9.479,1.0382
+FAC-1091,Ahanta West CHPS Compound 1091,CHPS Compound,Western,Ahanta West,0,34,Yes,9.2673,-1.6282
+FAC-1092,Ahanta West Health Centre 1092,Health Centre,Western,Ahanta West,0,154,Yes,10.9969,-0.847
+FAC-1093,Ahanta West Polyclinic 1093,Polyclinic,Western,Ahanta West,168,140,Yes,5.1,-0.8734
+FAC-1094,Ahanta West Hospital 1094,Hospital,Western,Ahanta West,159,218,Yes,7.7378,0.3287
+FAC-1095,Tarkwa-Nsuaem Health Centre 1095,Health Centre,Western,Tarkwa-Nsuaem,0,28,Yes,7.86,-1.3676
+FAC-1096,Tarkwa-Nsuaem CHPS Compound 1096,CHPS Compound,Western,Tarkwa-Nsuaem,0,187,Yes,5.2899,-1.4177
+FAC-1097,Tarkwa-Nsuaem Health Centre 1097,Health Centre,Western,Tarkwa-Nsuaem,0,300,Yes,9.6273,-0.3859
+FAC-1098,Prestea-Huni Valley Polyclinic 1098,Polyclinic,Western,Prestea-Huni Valley,35,284,Yes,9.1228,0.3843
+FAC-1099,Prestea-Huni Valley CHPS Compound 1099,CHPS Compound,Western,Prestea-Huni Valley,0,199,Yes,9.7882,0.0065
+FAC-1100,Prestea-Huni Valley Health Centre 1100,Health Centre,Western,Prestea-Huni Valley,0,97,Yes,9.6905,-1.2917
+FAC-1101,Prestea-Huni Valley Health Centre 1101,Health Centre,Western,Prestea-Huni Valley,0,97,Yes,10.2909,-1.1927
+FAC-1102,Prestea-Huni Valley Polyclinic 1102,Polyclinic,Western,Prestea-Huni Valley,190,32,Yes,6.0819,0.9126
+FAC-1103,Prestea-Huni Valley Hospital 1103,Hospital,Western,Prestea-Huni Valley,92,46,Yes,10.1854,0.0152
+FAC-1104,Prestea-Huni Valley Clinic 1104,Clinic,Western,Prestea-Huni Valley,0,268,Yes,7.4418,1.0766
+FAC-1105,Prestea-Huni Valley Hospital 1105,Hospital,Western,Prestea-Huni Valley,40,69,Yes,4.8555,-2.6297
+FAC-1106,Prestea-Huni Valley Clinic 1106,Clinic,Western,Prestea-Huni Valley,0,170,Yes,10.4863,-2.1045
+FAC-1107,Prestea-Huni Valley Health Centre 1107,Health Centre,Western,Prestea-Huni Valley,0,168,Yes,8.8224,-0.6497
+FAC-1108,Prestea-Huni Valley Polyclinic 1108,Polyclinic,Western,Prestea-Huni Valley,150,218,Yes,8.3544,-2.6293
+FAC-1109,Prestea-Huni Valley Polyclinic 1109,Polyclinic,Western,Prestea-Huni Valley,113,127,Yes,5.5156,-1.6625
+FAC-1110,Ellembelle Clinic 1110,Clinic,Western,Ellembelle,0,224,No,8.8639,-0.7077
+FAC-1111,Ellembelle Health Centre 1111,Health Centre,Western,Ellembelle,0,240,Yes,8.382,-0.2179
+FAC-1112,Ellembelle CHPS Compound 1112,CHPS Compound,Western,Ellembelle,0,238,Yes,7.5246,-2.4615
+FAC-1113,Ellembelle Health Centre 1113,Health Centre,Western,Ellembelle,0,223,Yes,7.6127,1.1509
+FAC-1114,Ellembelle Hospital 1114,Hospital,Western,Ellembelle,186,139,No,6.7263,0.348
+FAC-1115,Ellembelle Health Centre 1115,Health Centre,Western,Ellembelle,0,243,Yes,8.7267,-1.1507
+FAC-1116,New Juaben South CHPS Compound 1116,CHPS Compound,Eastern,New Juaben South,0,291,No,7.1309,0.2706
+FAC-1117,New Juaben South Polyclinic 1117,Polyclinic,Eastern,New Juaben South,156,63,Yes,6.5651,-0.1308
+FAC-1118,New Juaben South Health Centre 1118,Health Centre,Eastern,New Juaben South,0,18,Yes,7.0973,-0.8164
+FAC-1119,New Juaben South Polyclinic 1119,Polyclinic,Eastern,New Juaben South,84,225,Yes,10.0307,-0.1187
+FAC-1120,New Juaben South Clinic 1120,Clinic,Eastern,New Juaben South,0,224,Yes,10.7413,-0.0637
+FAC-1121,Birim Central CHPS Compound 1121,CHPS Compound,Eastern,Birim Central,0,223,Yes,8.4278,0.5301
+FAC-1122,Birim Central Clinic 1122,Clinic,Eastern,Birim Central,0,204,No,7.4369,0.2713
+FAC-1123,Birim Central Clinic 1123,Clinic,Eastern,Birim Central,0,185,Yes,8.965,-1.8381
+FAC-1124,Birim Central Hospital 1124,Hospital,Eastern,Birim Central,183,24,Yes,6.0505,-1.2607
+FAC-1125,Birim Central CHPS Compound 1125,CHPS Compound,Eastern,Birim Central,0,44,No,5.5584,-2.6479
+FAC-1126,Birim Central Hospital 1126,Hospital,Eastern,Birim Central,130,17,Yes,10.3721,-2.0194
+FAC-1127,Birim Central Health Centre 1127,Health Centre,Eastern,Birim Central,0,67,Yes,8.5027,-1.9
+FAC-1128,Kwahu South Hospital 1128,Hospital,Eastern,Kwahu South,140,141,No,10.8349,0.7091
+FAC-1129,Kwahu South Clinic 1129,Clinic,Eastern,Kwahu South,0,186,Yes,4.989,-1.0215
+FAC-1130,Kwahu South Hospital 1130,Hospital,Eastern,Kwahu South,21,151,Yes,4.7275,1.0553
+FAC-1131,Kwahu South CHPS Compound 1131,CHPS Compound,Eastern,Kwahu South,0,42,No,10.4239,-2.5181
+FAC-1132,Kwahu South Clinic 1132,Clinic,Eastern,Kwahu South,0,294,Yes,6.2751,-1.1093
+FAC-1133,Kwahu South Clinic 1133,Clinic,Eastern,Kwahu South,0,103,Yes,8.1041,1.1561
+FAC-1134,Kwahu South Clinic 1134,Clinic,Eastern,Kwahu South,0,216,Yes,5.3725,-0.6371
+FAC-1135,Kwahu South Hospital 1135,Hospital,Eastern,Kwahu South,136,262,Yes,4.8855,0.5111
+FAC-1136,Kwahu South CHPS Compound 1136,CHPS Compound,Eastern,Kwahu South,0,170,Yes,7.4983,-1.0556
+FAC-1137,Abuakwa South CHPS Compound 1137,CHPS Compound,Eastern,Abuakwa South,0,178,Yes,7.2645,0.9128
+FAC-1138,Abuakwa South Clinic 1138,Clinic,Eastern,Abuakwa South,0,294,Yes,6.9273,-0.1759
+FAC-1139,Abuakwa South Clinic 1139,Clinic,Eastern,Abuakwa South,0,103,Yes,5.6552,0.0115
+FAC-1140,Abuakwa South Polyclinic 1140,Polyclinic,Eastern,Abuakwa South,189,87,Yes,9.7407,-3.0224
+FAC-1141,Abuakwa South Health Centre 1141,Health Centre,Eastern,Abuakwa South,0,20,No,9.2921,-2.9124
+FAC-1142,Suhum CHPS Compound 1142,CHPS Compound,Eastern,Suhum,0,37,Yes,7.3431,-2.3976
+FAC-1143,Suhum Polyclinic 1143,Polyclinic,Eastern,Suhum,186,211,Yes,7.3756,-0.4918
+FAC-1144,Suhum CHPS Compound 1144,CHPS Compound,Eastern,Suhum,0,164,Yes,5.8435,-2.909
+FAC-1145,Suhum Health Centre 1145,Health Centre,Eastern,Suhum,0,95,Yes,7.1004,-2.8065
+FAC-1146,Suhum Polyclinic 1146,Polyclinic,Eastern,Suhum,41,90,Yes,8.6142,0.1845
+FAC-1147,Suhum Clinic 1147,Clinic,Eastern,Suhum,0,79,Yes,7.0887,0.9816
+FAC-1148,Suhum Hospital 1148,Hospital,Eastern,Suhum,157,257,Yes,6.8027,-1.4634
+FAC-1149,Suhum Clinic 1149,Clinic,Eastern,Suhum,0,161,Yes,4.7018,0.154
+FAC-1150,Suhum Health Centre 1150,Health Centre,Eastern,Suhum,0,225,No,9.6728,-0.5097
+FAC-1151,Suhum Health Centre 1151,Health Centre,Eastern,Suhum,0,261,Yes,6.9229,-2.6653
+FAC-1152,Suhum CHPS Compound 1152,CHPS Compound,Eastern,Suhum,0,86,Yes,8.1976,-0.3622
+FAC-1153,Cape Coast Metropolitan Hospital 1153,Hospital,Central,Cape Coast Metropolitan,177,299,Yes,4.865,0.4414
+FAC-1154,Cape Coast Metropolitan Hospital 1154,Hospital,Central,Cape Coast Metropolitan,156,131,Yes,6.7377,0.7955
+FAC-1155,Cape Coast Metropolitan Clinic 1155,Clinic,Central,Cape Coast Metropolitan,0,167,Yes,10.9275,0.6049
+FAC-1156,Cape Coast Metropolitan Health Centre 1156,Health Centre,Central,Cape Coast Metropolitan,0,18,Yes,5.1397,-2.3723
+FAC-1157,Mfantsiman Clinic 1157,Clinic,Central,Mfantsiman,0,292,Yes,9.9583,-0.0199
+FAC-1158,Mfantsiman Hospital 1158,Hospital,Central,Mfantsiman,74,276,Yes,8.6142,0.4354
+FAC-1159,Mfantsiman Clinic 1159,Clinic,Central,Mfantsiman,0,260,Yes,8.3177,-1.7341
+FAC-1160,Mfantsiman CHPS Compound 1160,CHPS Compound,Central,Mfantsiman,0,32,Yes,9.2003,-2.6413
+FAC-1161,Mfantsiman Hospital 1161,Hospital,Central,Mfantsiman,144,200,Yes,10.0469,1.1754
+FAC-1162,Mfantsiman Clinic 1162,Clinic,Central,Mfantsiman,0,71,Yes,6.8451,-2.4903
+FAC-1163,Mfantsiman Clinic 1163,Clinic,Central,Mfantsiman,0,189,Yes,7.4743,0.0208
+FAC-1164,Mfantsiman Polyclinic 1164,Polyclinic,Central,Mfantsiman,133,54,Yes,4.832,-2.6088
+FAC-1165,Mfantsiman Health Centre 1165,Health Centre,Central,Mfantsiman,0,227,Yes,8.4071,-0.4624
+FAC-1166,Mfantsiman Health Centre 1166,Health Centre,Central,Mfantsiman,0,210,No,8.3976,-2.464
+FAC-1167,Komenda-Edina Polyclinic 1167,Polyclinic,Central,Komenda-Edina,45,268,Yes,5.9165,0.207
+FAC-1168,Komenda-Edina Polyclinic 1168,Polyclinic,Central,Komenda-Edina,56,137,Yes,6.1054,0.7466
+FAC-1169,Komenda-Edina Health Centre 1169,Health Centre,Central,Komenda-Edina,0,47,No,9.6394,-3.2563
+FAC-1170,Komenda-Edina CHPS Compound 1170,CHPS Compound,Central,Komenda-Edina,0,17,Yes,6.1664,-1.1941
+FAC-1171,Komenda-Edina Hospital 1171,Hospital,Central,Komenda-Edina,100,91,No,5.9181,-2.3373
+FAC-1172,Komenda-Edina Health Centre 1172,Health Centre,Central,Komenda-Edina,0,101,Yes,6.1411,0.6224
+FAC-1173,Komenda-Edina Polyclinic 1173,Polyclinic,Central,Komenda-Edina,10,212,Yes,5.9637,-0.4803
+FAC-1174,Komenda-Edina Clinic 1174,Clinic,Central,Komenda-Edina,0,27,Yes,10.8031,-0.8095
+FAC-1175,Komenda-Edina Polyclinic 1175,Polyclinic,Central,Komenda-Edina,133,26,No,9.6906,-2.775
+FAC-1176,Komenda-Edina Clinic 1176,Clinic,Central,Komenda-Edina,0,246,Yes,9.8233,-3.0581
+FAC-1177,Komenda-Edina Health Centre 1177,Health Centre,Central,Komenda-Edina,0,285,Yes,8.7546,-2.6682
+FAC-1178,Agona West Clinic 1178,Clinic,Central,Agona West,0,147,Yes,5.4001,-0.4933
+FAC-1179,Agona West CHPS Compound 1179,CHPS Compound,Central,Agona West,0,28,Yes,11.0151,-2.5201
+FAC-1180,Agona West Hospital 1180,Hospital,Central,Agona West,86,103,Yes,7.2612,-0.1402
+FAC-1181,Agona West Clinic 1181,Clinic,Central,Agona West,0,167,Yes,10.8049,-0.1461
+FAC-1182,Assin Central CHPS Compound 1182,CHPS Compound,Central,Assin Central,0,140,Yes,6.4085,0.1072
+FAC-1183,Assin Central CHPS Compound 1183,CHPS Compound,Central,Assin Central,0,246,Yes,9.5136,-1.5816
+FAC-1184,Assin Central Hospital 1184,Hospital,Central,Assin Central,13,239,Yes,8.0553,0.2318
+FAC-1185,Assin Central Clinic 1185,Clinic,Central,Assin Central,0,169,No,6.8372,-1.1355
+FAC-1186,Tamale Metropolitan Health Centre 1186,Health Centre,Northern,Tamale Metropolitan,0,68,Yes,6.9819,0.2155
+FAC-1187,Tamale Metropolitan Hospital 1187,Hospital,Northern,Tamale Metropolitan,193,294,Yes,9.8091,-1.0995
+FAC-1188,Tamale Metropolitan Clinic 1188,Clinic,Northern,Tamale Metropolitan,0,220,Yes,7.2091,0.4289
+FAC-1189,Tamale Metropolitan Hospital 1189,Hospital,Northern,Tamale Metropolitan,19,75,Yes,11.0835,-1.1155
+FAC-1190,Tamale Metropolitan Polyclinic 1190,Polyclinic,Northern,Tamale Metropolitan,21,98,No,9.7707,0.6075
+FAC-1191,Tamale Metropolitan Hospital 1191,Hospital,Northern,Tamale Metropolitan,98,264,No,5.5217,-0.8627
+FAC-1192,Tamale Metropolitan Health Centre 1192,Health Centre,Northern,Tamale Metropolitan,0,40,Yes,8.8091,-1.0422
+FAC-1193,Tamale Metropolitan Health Centre 1193,Health Centre,Northern,Tamale Metropolitan,0,31,Yes,6.0572,-2.5162
+FAC-1194,Tamale Metropolitan Polyclinic 1194,Polyclinic,Northern,Tamale Metropolitan,39,193,Yes,7.164,0.3459
+FAC-1195,Tamale Metropolitan Hospital 1195,Hospital,Northern,Tamale Metropolitan,43,194,Yes,5.3201,-2.3459
+FAC-1196,Tamale Metropolitan Clinic 1196,Clinic,Northern,Tamale Metropolitan,0,273,Yes,10.5675,-0.895
+FAC-1197,Sagnarigu Hospital 1197,Hospital,Northern,Sagnarigu,169,253,Yes,10.4791,0.6742
+FAC-1198,Sagnarigu Hospital 1198,Hospital,Northern,Sagnarigu,191,88,Yes,8.7086,0.3383
+FAC-1199,Sagnarigu Polyclinic 1199,Polyclinic,Northern,Sagnarigu,112,68,Yes,10.0791,-0.1536
+FAC-1200,Sagnarigu Hospital 1200,Hospital,Northern,Sagnarigu,67,261,Yes,8.4581,-3.0752
+FAC-1201,Sagnarigu Clinic 1201,Clinic,Northern,Sagnarigu,0,172,Yes,10.2568,-2.8679
+FAC-1202,Sagnarigu Health Centre 1202,Health Centre,Northern,Sagnarigu,0,39,Yes,9.9056,-0.0016
+FAC-1203,Sagnarigu CHPS Compound 1203,CHPS Compound,Northern,Sagnarigu,0,158,Yes,5.1331,-2.3801
+FAC-1204,Sagnarigu Polyclinic 1204,Polyclinic,Northern,Sagnarigu,188,46,Yes,7.4945,-3.0734
+FAC-1205,Sagnarigu Health Centre 1205,Health Centre,Northern,Sagnarigu,0,49,No,10.0358,-0.8918
+FAC-1206,Sagnarigu Clinic 1206,Clinic,Northern,Sagnarigu,0,116,Yes,9.2898,-2.018
+FAC-1207,Sagnarigu Clinic 1207,Clinic,Northern,Sagnarigu,0,156,No,9.2459,-3.0241
+FAC-1208,Sagnarigu Health Centre 1208,Health Centre,Northern,Sagnarigu,0,79,Yes,6.2183,-0.6877
+FAC-1209,Yendi Municipal CHPS Compound 1209,CHPS Compound,Northern,Yendi Municipal,0,129,Yes,7.1817,-2.8881
+FAC-1210,Yendi Municipal Hospital 1210,Hospital,Northern,Yendi Municipal,44,106,No,7.1772,-2.5262
+FAC-1211,Yendi Municipal Hospital 1211,Hospital,Northern,Yendi Municipal,19,210,Yes,9.604,-0.4519
+FAC-1212,Yendi Municipal Clinic 1212,Clinic,Northern,Yendi Municipal,0,278,Yes,6.6323,1.1035
+FAC-1213,Yendi Municipal Health Centre 1213,Health Centre,Northern,Yendi Municipal,0,152,Yes,5.3917,-1.4771
+FAC-1214,Yendi Municipal Hospital 1214,Hospital,Northern,Yendi Municipal,78,95,No,6.9345,0.7704
+FAC-1215,Yendi Municipal Hospital 1215,Hospital,Northern,Yendi Municipal,198,36,No,10.1255,-2.0971
+FAC-1216,Tolon Polyclinic 1216,Polyclinic,Northern,Tolon,134,275,Yes,8.6947,0.2697
+FAC-1217,Tolon Hospital 1217,Hospital,Northern,Tolon,97,35,Yes,7.7004,0.7202
+FAC-1218,Tolon CHPS Compound 1218,CHPS Compound,Northern,Tolon,0,62,Yes,10.5605,-2.7719
+FAC-1219,Tolon Clinic 1219,Clinic,Northern,Tolon,0,17,No,9.5409,0.2924
+FAC-1220,Tolon Hospital 1220,Hospital,Northern,Tolon,98,173,No,10.964,-0.2302
+FAC-1221,Tolon Polyclinic 1221,Polyclinic,Northern,Tolon,37,193,Yes,8.873,-2.3065
+FAC-1222,Tolon Hospital 1222,Hospital,Northern,Tolon,11,179,Yes,5.7034,-0.3777
+FAC-1223,Tolon Health Centre 1223,Health Centre,Northern,Tolon,0,50,Yes,7.0263,-3.1753
+FAC-1224,Tolon Hospital 1224,Hospital,Northern,Tolon,94,91,Yes,10.1784,-3.2402
+FAC-1225,Tolon Health Centre 1225,Health Centre,Northern,Tolon,0,258,Yes,9.1953,-0.5769
+FAC-1226,Savelugu CHPS Compound 1226,CHPS Compound,Northern,Savelugu,0,104,Yes,9.7292,0.8325
+FAC-1227,Savelugu Health Centre 1227,Health Centre,Northern,Savelugu,0,34,Yes,10.2367,-3.1529
+FAC-1228,Savelugu CHPS Compound 1228,CHPS Compound,Northern,Savelugu,0,176,Yes,6.7406,-1.1715
+FAC-1229,Savelugu Polyclinic 1229,Polyclinic,Northern,Savelugu,39,167,Yes,8.3191,-1.1656
+FAC-1230,Savelugu Hospital 1230,Hospital,Northern,Savelugu,129,269,Yes,5.434,1.0619
+FAC-1231,Savelugu CHPS Compound 1231,CHPS Compound,Northern,Savelugu,0,75,Yes,6.4242,0.9599
+FAC-1232,Bolgatanga Municipal Hospital 1232,Hospital,Upper East,Bolgatanga Municipal,57,172,No,6.5795,-1.8502
+FAC-1233,Bolgatanga Municipal Health Centre 1233,Health Centre,Upper East,Bolgatanga Municipal,0,58,Yes,6.2545,-3.1181
+FAC-1234,Bolgatanga Municipal Polyclinic 1234,Polyclinic,Upper East,Bolgatanga Municipal,125,300,No,7.593,-2.2218
+FAC-1235,Bolgatanga Municipal CHPS Compound 1235,CHPS Compound,Upper East,Bolgatanga Municipal,0,255,Yes,8.4202,-0.5932
+FAC-1236,Bolgatanga Municipal Hospital 1236,Hospital,Upper East,Bolgatanga Municipal,22,152,Yes,5.9516,-1.5854
+FAC-1237,Bolgatanga Municipal Hospital 1237,Hospital,Upper East,Bolgatanga Municipal,137,227,No,8.6262,-2.1235
+FAC-1238,Bolgatanga Municipal Polyclinic 1238,Polyclinic,Upper East,Bolgatanga Municipal,175,115,Yes,8.3159,1.134
+FAC-1239,Bolgatanga Municipal Clinic 1239,Clinic,Upper East,Bolgatanga Municipal,0,133,Yes,6.3357,-0.6669
+FAC-1240,Bolgatanga Municipal Health Centre 1240,Health Centre,Upper East,Bolgatanga Municipal,0,60,Yes,5.9376,-2.8105
+FAC-1241,Bolgatanga Municipal CHPS Compound 1241,CHPS Compound,Upper East,Bolgatanga Municipal,0,145,No,10.5094,0.3215
+FAC-1242,Bolgatanga Municipal CHPS Compound 1242,CHPS Compound,Upper East,Bolgatanga Municipal,0,225,No,8.2507,1.1984
+FAC-1243,Bolgatanga Municipal Polyclinic 1243,Polyclinic,Upper East,Bolgatanga Municipal,96,50,No,6.2109,-2.6453
+FAC-1244,Bawku Municipal Hospital 1244,Hospital,Upper East,Bawku Municipal,140,133,No,9.6488,-1.8163
+FAC-1245,Bawku Municipal Polyclinic 1245,Polyclinic,Upper East,Bawku Municipal,147,94,Yes,10.2675,-3.2645
+FAC-1246,Bawku Municipal CHPS Compound 1246,CHPS Compound,Upper East,Bawku Municipal,0,175,Yes,10.8015,-3.1064
+FAC-1247,Bawku Municipal Hospital 1247,Hospital,Upper East,Bawku Municipal,1,133,Yes,5.0614,-1.1113
+FAC-1248,Bawku Municipal CHPS Compound 1248,CHPS Compound,Upper East,Bawku Municipal,0,51,Yes,7.3389,-3.056
+FAC-1249,Bawku Municipal Clinic 1249,Clinic,Upper East,Bawku Municipal,0,219,No,9.2955,-1.8899
+FAC-1250,Bawku Municipal Health Centre 1250,Health Centre,Upper East,Bawku Municipal,0,13,Yes,9.5726,-1.6075
+FAC-1251,Bawku Municipal Polyclinic 1251,Polyclinic,Upper East,Bawku Municipal,107,213,No,5.7708,-1.3764
+FAC-1252,Bawku Municipal Health Centre 1252,Health Centre,Upper East,Bawku Municipal,0,224,Yes,8.1463,1.1233
+FAC-1253,Kassena Nankana West Hospital 1253,Hospital,Upper East,Kassena Nankana West,154,23,Yes,10.784,-2.0052
+FAC-1254,Kassena Nankana West CHPS Compound 1254,CHPS Compound,Upper East,Kassena Nankana West,0,128,Yes,9.2362,-1.7343
+FAC-1255,Kassena Nankana West Health Centre 1255,Health Centre,Upper East,Kassena Nankana West,0,204,Yes,9.9318,-0.3583
+FAC-1256,Kassena Nankana West CHPS Compound 1256,CHPS Compound,Upper East,Kassena Nankana West,0,192,Yes,10.5145,-0.1146
+FAC-1257,Kassena Nankana West Hospital 1257,Hospital,Upper East,Kassena Nankana West,18,267,Yes,7.4903,-0.1216
+FAC-1258,Kassena Nankana West Polyclinic 1258,Polyclinic,Upper East,Kassena Nankana West,55,86,No,6.111,-0.2639
+FAC-1259,Builsa North Health Centre 1259,Health Centre,Upper East,Builsa North,0,240,Yes,8.422,0.2257
+FAC-1260,Builsa North Clinic 1260,Clinic,Upper East,Builsa North,0,89,Yes,7.0883,-1.7232
+FAC-1261,Builsa North Health Centre 1261,Health Centre,Upper East,Builsa North,0,294,Yes,6.2889,-0.5845
+FAC-1262,Builsa North Health Centre 1262,Health Centre,Upper East,Builsa North,0,244,Yes,8.6111,-2.8009
+FAC-1263,Builsa North Polyclinic 1263,Polyclinic,Upper East,Builsa North,125,237,Yes,7.3811,-2.6936
+FAC-1264,Builsa North Hospital 1264,Hospital,Upper East,Builsa North,18,219,Yes,7.2974,-0.7432
+FAC-1265,Builsa North Clinic 1265,Clinic,Upper East,Builsa North,0,18,No,7.9685,-2.5036
+FAC-1266,Builsa North Polyclinic 1266,Polyclinic,Upper East,Builsa North,178,137,Yes,7.2082,-2.486
+FAC-1267,Builsa North Hospital 1267,Hospital,Upper East,Builsa North,130,6,Yes,9.6885,-0.9384
+FAC-1268,Talensi CHPS Compound 1268,CHPS Compound,Upper East,Talensi,0,17,Yes,6.1296,-0.7782
+FAC-1269,Talensi Hospital 1269,Hospital,Upper East,Talensi,103,139,Yes,5.9258,0.3184
+FAC-1270,Talensi Clinic 1270,Clinic,Upper East,Talensi,0,55,Yes,7.2518,-0.0246
+FAC-1271,Talensi Health Centre 1271,Health Centre,Upper East,Talensi,0,259,Yes,7.1708,-0.3492
+FAC-1272,Talensi CHPS Compound 1272,CHPS Compound,Upper East,Talensi,0,134,Yes,9.7641,-1.9681
+FAC-1273,Talensi Polyclinic 1273,Polyclinic,Upper East,Talensi,108,103,Yes,6.0807,-2.1539
+FAC-1274,Wa Municipal Hospital 1274,Hospital,Upper West,Wa Municipal,164,21,Yes,6.1892,-0.4969
+FAC-1275,Wa Municipal Hospital 1275,Hospital,Upper West,Wa Municipal,149,101,Yes,10.7334,-2.5522
+FAC-1276,Wa Municipal Polyclinic 1276,Polyclinic,Upper West,Wa Municipal,79,188,Yes,5.4192,0.8832
+FAC-1277,Lawra CHPS Compound 1277,CHPS Compound,Upper West,Lawra,0,232,No,10.6618,-3.0901
+FAC-1278,Lawra Clinic 1278,Clinic,Upper West,Lawra,0,228,Yes,8.8429,0.676
+FAC-1279,Lawra Clinic 1279,Clinic,Upper West,Lawra,0,71,Yes,6.7275,-2.6785
+FAC-1280,Lawra Health Centre 1280,Health Centre,Upper West,Lawra,0,255,Yes,4.9837,0.8376
+FAC-1281,Lawra Clinic 1281,Clinic,Upper West,Lawra,0,92,No,6.6142,-3.0184
+FAC-1282,Lawra Polyclinic 1282,Polyclinic,Upper West,Lawra,60,197,No,7.4857,1.062
+FAC-1283,Lawra Clinic 1283,Clinic,Upper West,Lawra,0,249,No,5.9062,-1.8917
+FAC-1284,Lawra Health Centre 1284,Health Centre,Upper West,Lawra,0,232,Yes,7.8438,-2.817
+FAC-1285,Lawra Health Centre 1285,Health Centre,Upper West,Lawra,0,268,Yes,9.343,-1.8613
+FAC-1286,Jirapa Hospital 1286,Hospital,Upper West,Jirapa,148,241,Yes,4.9218,0.4662
+FAC-1287,Jirapa Health Centre 1287,Health Centre,Upper West,Jirapa,0,103,Yes,6.1729,-2.5297
+FAC-1288,Jirapa Health Centre 1288,Health Centre,Upper West,Jirapa,0,47,No,5.4933,-1.9443
+FAC-1289,Jirapa Clinic 1289,Clinic,Upper West,Jirapa,0,177,No,5.9018,-2.9526
+FAC-1290,Jirapa Polyclinic 1290,Polyclinic,Upper West,Jirapa,90,122,No,4.814,-0.774
+FAC-1291,Jirapa Health Centre 1291,Health Centre,Upper West,Jirapa,0,159,Yes,5.5703,0.1905
+FAC-1292,Jirapa Clinic 1292,Clinic,Upper West,Jirapa,0,115,Yes,10.4018,-2.463
+FAC-1293,Jirapa Polyclinic 1293,Polyclinic,Upper West,Jirapa,115,112,No,8.3666,-1.0134
+FAC-1294,Jirapa Polyclinic 1294,Polyclinic,Upper West,Jirapa,189,109,Yes,4.919,-1.5457
+FAC-1295,Jirapa Polyclinic 1295,Polyclinic,Upper West,Jirapa,134,232,No,10.4293,-3.2408
+FAC-1296,Jirapa CHPS Compound 1296,CHPS Compound,Upper West,Jirapa,0,25,Yes,10.7231,0.52
+FAC-1297,Nandom Health Centre 1297,Health Centre,Upper West,Nandom,0,104,Yes,10.136,-2.8835
+FAC-1298,Nandom Hospital 1298,Hospital,Upper West,Nandom,71,46,Yes,9.253,0.8541
+FAC-1299,Nandom Hospital 1299,Hospital,Upper West,Nandom,87,31,Yes,5.3526,0.6112
+FAC-1300,Nandom CHPS Compound 1300,CHPS Compound,Upper West,Nandom,0,87,Yes,10.9896,-3.0968
+FAC-1301,Nandom Health Centre 1301,Health Centre,Upper West,Nandom,0,265,Yes,10.9075,-0.3546
+FAC-1302,Nandom Health Centre 1302,Health Centre,Upper West,Nandom,0,249,Yes,7.9327,-1.6308
+FAC-1303,Sissala East Polyclinic 1303,Polyclinic,Upper West,Sissala East,42,232,No,5.071,-0.2903
+FAC-1304,Sissala East Hospital 1304,Hospital,Upper West,Sissala East,99,10,Yes,10.0983,-0.6397
+FAC-1305,Sissala East Polyclinic 1305,Polyclinic,Upper West,Sissala East,165,46,Yes,4.8001,0.076
+FAC-1306,Sissala East Health Centre 1306,Health Centre,Upper West,Sissala East,0,286,No,8.0248,-1.2379
+FAC-1307,Ho Municipal CHPS Compound 1307,CHPS Compound,Volta,Ho Municipal,0,214,Yes,10.669,-1.9335
+FAC-1308,Ho Municipal CHPS Compound 1308,CHPS Compound,Volta,Ho Municipal,0,204,Yes,9.2123,-1.8684
+FAC-1309,Ho Municipal Polyclinic 1309,Polyclinic,Volta,Ho Municipal,87,126,Yes,8.4715,1.1691
+FAC-1310,Ho Municipal CHPS Compound 1310,CHPS Compound,Volta,Ho Municipal,0,188,No,7.3982,0.6406
+FAC-1311,Ho Municipal Polyclinic 1311,Polyclinic,Volta,Ho Municipal,200,5,Yes,5.2643,-1.0107
+FAC-1312,Ho Municipal Health Centre 1312,Health Centre,Volta,Ho Municipal,0,207,No,6.1474,-1.1221
+FAC-1313,Keta Municipal Clinic 1313,Clinic,Volta,Keta Municipal,0,207,Yes,9.96,-1.1618
+FAC-1314,Keta Municipal Clinic 1314,Clinic,Volta,Keta Municipal,0,55,No,7.5999,-2.8624
+FAC-1315,Keta Municipal Clinic 1315,Clinic,Volta,Keta Municipal,0,251,No,6.2306,-1.9149
+FAC-1316,Keta Municipal Polyclinic 1316,Polyclinic,Volta,Keta Municipal,29,224,Yes,6.4124,-3.2013
+FAC-1317,Keta Municipal CHPS Compound 1317,CHPS Compound,Volta,Keta Municipal,0,294,No,9.7201,-1.4539
+FAC-1318,Keta Municipal Clinic 1318,Clinic,Volta,Keta Municipal,0,69,Yes,5.9448,0.5412
+FAC-1319,Keta Municipal Clinic 1319,Clinic,Volta,Keta Municipal,0,248,No,5.2983,-2.9921
+FAC-1320,Keta Municipal Clinic 1320,Clinic,Volta,Keta Municipal,0,116,Yes,9.7993,-2.0944
+FAC-1321,Keta Municipal Polyclinic 1321,Polyclinic,Volta,Keta Municipal,119,217,Yes,10.2835,0.5949
+FAC-1322,Ketu South Hospital 1322,Hospital,Volta,Ketu South,191,51,No,10.9537,-0.7963
+FAC-1323,Ketu South Clinic 1323,Clinic,Volta,Ketu South,0,112,Yes,7.4529,0.7683
+FAC-1324,Ketu South CHPS Compound 1324,CHPS Compound,Volta,Ketu South,0,221,Yes,6.2191,-2.6727
+FAC-1325,South Tongu Clinic 1325,Clinic,Volta,South Tongu,0,140,Yes,5.3831,-2.9337
+FAC-1326,South Tongu Hospital 1326,Hospital,Volta,South Tongu,116,64,No,11.0547,-1.904
+FAC-1327,South Tongu Clinic 1327,Clinic,Volta,South Tongu,0,289,Yes,7.4415,-0.0504
+FAC-1328,South Tongu CHPS Compound 1328,CHPS Compound,Volta,South Tongu,0,119,Yes,5.5794,-0.9542
+FAC-1329,South Tongu Clinic 1329,Clinic,Volta,South Tongu,0,286,No,5.2662,-0.7445
+FAC-1330,South Tongu Hospital 1330,Hospital,Volta,South Tongu,130,168,Yes,7.9898,1.0469
+FAC-1331,Hohoe Municipal Health Centre 1331,Health Centre,Volta,Hohoe Municipal,0,14,Yes,6.5549,-2.7094
+FAC-1332,Hohoe Municipal Polyclinic 1332,Polyclinic,Volta,Hohoe Municipal,85,41,No,6.1585,0.8
+FAC-1333,Hohoe Municipal Clinic 1333,Clinic,Volta,Hohoe Municipal,0,288,Yes,9.9858,-0.8278
+FAC-1334,Hohoe Municipal Clinic 1334,Clinic,Volta,Hohoe Municipal,0,34,No,5.719,-2.694
+FAC-1335,Hohoe Municipal Health Centre 1335,Health Centre,Volta,Hohoe Municipal,0,82,Yes,5.0993,0.9365
+FAC-1336,Hohoe Municipal Clinic 1336,Clinic,Volta,Hohoe Municipal,0,293,No,8.2089,-2.6769
+FAC-1337,Hohoe Municipal Hospital 1337,Hospital,Volta,Hohoe Municipal,20,178,Yes,7.0716,-1.3483
+FAC-1338,Hohoe Municipal Polyclinic 1338,Polyclinic,Volta,Hohoe Municipal,137,89,Yes,7.5678,-1.9081
+FAC-1339,Sunyani Municipal Clinic 1339,Clinic,Bono,Sunyani Municipal,0,254,Yes,9.0647,-0.6019
+FAC-1340,Sunyani Municipal Health Centre 1340,Health Centre,Bono,Sunyani Municipal,0,132,Yes,9.0367,-0.5082
+FAC-1341,Sunyani Municipal Health Centre 1341,Health Centre,Bono,Sunyani Municipal,0,133,Yes,7.5431,-2.5187
+FAC-1342,Sunyani Municipal Health Centre 1342,Health Centre,Bono,Sunyani Municipal,0,256,No,8.5893,-3.2214
+FAC-1343,Sunyani Municipal Health Centre 1343,Health Centre,Bono,Sunyani Municipal,0,48,Yes,4.8854,-0.0669
+FAC-1344,Sunyani Municipal Polyclinic 1344,Polyclinic,Bono,Sunyani Municipal,79,162,Yes,4.8333,-1.2607
+FAC-1345,Sunyani Municipal Health Centre 1345,Health Centre,Bono,Sunyani Municipal,0,45,Yes,7.5848,-2.6043
+FAC-1346,Sunyani Municipal Hospital 1346,Hospital,Bono,Sunyani Municipal,124,100,Yes,10.3329,-0.0169
+FAC-1347,Sunyani Municipal Hospital 1347,Hospital,Bono,Sunyani Municipal,137,203,Yes,9.761,-2.0001
+FAC-1348,Berekum East Polyclinic 1348,Polyclinic,Bono,Berekum East,157,133,Yes,5.5355,-0.0509
+FAC-1349,Berekum East Polyclinic 1349,Polyclinic,Bono,Berekum East,67,233,Yes,4.7748,-2.7754
+FAC-1350,Berekum East Polyclinic 1350,Polyclinic,Bono,Berekum East,77,46,Yes,9.0528,-1.3453
+FAC-1351,Berekum East Hospital 1351,Hospital,Bono,Berekum East,79,274,No,9.8992,-2.0648
+FAC-1352,Berekum East Health Centre 1352,Health Centre,Bono,Berekum East,0,73,No,7.6862,-1.9708
+FAC-1353,Berekum East CHPS Compound 1353,CHPS Compound,Bono,Berekum East,0,282,Yes,5.1739,-1.0962
+FAC-1354,Berekum East Health Centre 1354,Health Centre,Bono,Berekum East,0,174,Yes,5.3891,1.0955
+FAC-1355,Berekum East CHPS Compound 1355,CHPS Compound,Bono,Berekum East,0,270,Yes,8.8125,-2.1355
+FAC-1356,Berekum East Clinic 1356,Clinic,Bono,Berekum East,0,62,Yes,6.256,-0.2492
+FAC-1357,Berekum East Hospital 1357,Hospital,Bono,Berekum East,109,287,Yes,5.9811,1.0512
+FAC-1358,Berekum East Hospital 1358,Hospital,Bono,Berekum East,10,69,Yes,5.8597,-2.2097
+FAC-1359,Berekum East CHPS Compound 1359,CHPS Compound,Bono,Berekum East,0,135,Yes,7.7276,0.3358
+FAC-1360,Dormaa Central CHPS Compound 1360,CHPS Compound,Bono,Dormaa Central,0,285,Yes,5.5485,-0.6465
+FAC-1361,Dormaa Central CHPS Compound 1361,CHPS Compound,Bono,Dormaa Central,0,77,Yes,9.5259,-1.6972
+FAC-1362,Dormaa Central CHPS Compound 1362,CHPS Compound,Bono,Dormaa Central,0,135,No,10.5985,-0.4913
+FAC-1363,Dormaa Central Hospital 1363,Hospital,Bono,Dormaa Central,47,36,Yes,9.0027,-2.1393
+FAC-1364,Dormaa Central Polyclinic 1364,Polyclinic,Bono,Dormaa Central,73,59,Yes,8.4135,-1.8225
+FAC-1365,Dormaa Central Clinic 1365,Clinic,Bono,Dormaa Central,0,298,No,6.0888,-0.5071
+FAC-1366,Dormaa Central Polyclinic 1366,Polyclinic,Bono,Dormaa Central,136,7,Yes,7.9215,-0.012
+FAC-1367,Dormaa Central Clinic 1367,Clinic,Bono,Dormaa Central,0,119,Yes,8.9066,-1.3541
+FAC-1368,Dormaa Central Polyclinic 1368,Polyclinic,Bono,Dormaa Central,58,222,No,10.3794,-3.0135
+FAC-1369,Dormaa Central Clinic 1369,Clinic,Bono,Dormaa Central,0,133,Yes,5.5783,-3.2106
+FAC-1370,Dormaa Central Polyclinic 1370,Polyclinic,Bono,Dormaa Central,46,90,Yes,5.5395,-0.4052
+FAC-1371,Dormaa Central Hospital 1371,Hospital,Bono,Dormaa Central,164,289,Yes,7.8015,-1.2681
+FAC-1372,Jaman South Polyclinic 1372,Polyclinic,Bono,Jaman South,17,300,Yes,10.834,-2.5508
+FAC-1373,Jaman South CHPS Compound 1373,CHPS Compound,Bono,Jaman South,0,34,No,5.907,-2.2181
+FAC-1374,Jaman South Polyclinic 1374,Polyclinic,Bono,Jaman South,152,235,Yes,4.991,1.1996
+FAC-1375,Jaman South Hospital 1375,Hospital,Bono,Jaman South,29,137,Yes,6.4464,-0.3571
+FAC-1376,Tain Hospital 1376,Hospital,Bono,Tain,119,192,Yes,9.3999,-1.8169
+FAC-1377,Tain Polyclinic 1377,Polyclinic,Bono,Tain,120,31,Yes,5.1118,-3.2519
+FAC-1378,Tain Polyclinic 1378,Polyclinic,Bono,Tain,185,21,No,9.7808,-2.2666
+FAC-1379,Tain Health Centre 1379,Health Centre,Bono,Tain,0,95,No,5.483,0.2303
+FAC-1380,Tain Hospital 1380,Hospital,Bono,Tain,169,119,Yes,5.8475,-0.9595
+FAC-1381,Tain Polyclinic 1381,Polyclinic,Bono,Tain,36,295,Yes,7.5361,-1.583
+FAC-1382,Tain Hospital 1382,Hospital,Bono,Tain,68,236,Yes,8.8198,-2.4819
+FAC-1383,Techiman Municipal Clinic 1383,Clinic,Bono East,Techiman Municipal,0,273,Yes,7.7907,0.2377
+FAC-1384,Techiman Municipal Polyclinic 1384,Polyclinic,Bono East,Techiman Municipal,87,156,Yes,8.5747,-1.9394
+FAC-1385,Techiman Municipal Health Centre 1385,Health Centre,Bono East,Techiman Municipal,0,294,Yes,8.9645,-0.298
+FAC-1386,Nkoranza South Clinic 1386,Clinic,Bono East,Nkoranza South,0,275,Yes,7.8796,-2.1654
+FAC-1387,Nkoranza South Polyclinic 1387,Polyclinic,Bono East,Nkoranza South,46,269,Yes,8.9259,-1.2652
+FAC-1388,Nkoranza South Health Centre 1388,Health Centre,Bono East,Nkoranza South,0,118,Yes,9.4561,0.1994
+FAC-1389,Nkoranza South CHPS Compound 1389,CHPS Compound,Bono East,Nkoranza South,0,249,Yes,8.8159,-3.2361
+FAC-1390,Atebubu-Amantin CHPS Compound 1390,CHPS Compound,Bono East,Atebubu-Amantin,0,244,Yes,9.459,0.7884
+FAC-1391,Atebubu-Amantin Polyclinic 1391,Polyclinic,Bono East,Atebubu-Amantin,88,200,Yes,6.5153,-2.2867
+FAC-1392,Atebubu-Amantin Health Centre 1392,Health Centre,Bono East,Atebubu-Amantin,0,141,No,7.124,-2.5045
+FAC-1393,Kintampo North Polyclinic 1393,Polyclinic,Bono East,Kintampo North,138,267,Yes,8.3355,-2.3552
+FAC-1394,Kintampo North Clinic 1394,Clinic,Bono East,Kintampo North,0,194,Yes,8.2572,-2.161
+FAC-1395,Kintampo North Clinic 1395,Clinic,Bono East,Kintampo North,0,162,Yes,7.6996,0.3667
+FAC-1396,Sene West Polyclinic 1396,Polyclinic,Bono East,Sene West,158,69,Yes,8.138,-1.3388
+FAC-1397,Sene West Hospital 1397,Hospital,Bono East,Sene West,179,205,Yes,5.23,0.3576
+FAC-1398,Sene West Health Centre 1398,Health Centre,Bono East,Sene West,0,243,Yes,8.3983,0.8191
+FAC-1399,Sene West Polyclinic 1399,Polyclinic,Bono East,Sene West,21,71,Yes,5.5812,-2.9118
+FAC-1400,Sene West Clinic 1400,Clinic,Bono East,Sene West,0,245,Yes,6.4307,-1.2301
+FAC-1401,Sene West Clinic 1401,Clinic,Bono East,Sene West,0,223,Yes,9.8744,-0.7176
+FAC-1402,Sene West CHPS Compound 1402,CHPS Compound,Bono East,Sene West,0,45,Yes,4.9585,-0.04
+FAC-1403,Sene West Health Centre 1403,Health Centre,Bono East,Sene West,0,87,No,10.5449,-2.6961
+FAC-1404,Sene West Hospital 1404,Hospital,Bono East,Sene West,69,56,No,9.7981,-1.4311
+FAC-1405,Sene West Hospital 1405,Hospital,Bono East,Sene West,17,6,Yes,5.5138,-3.0416
+FAC-1406,Sene West Polyclinic 1406,Polyclinic,Bono East,Sene West,50,115,Yes,7.0472,0.2164
+FAC-1407,Sene West Polyclinic 1407,Polyclinic,Bono East,Sene West,54,164,Yes,8.4199,-1.9574
+FAC-1408,Tano South Hospital 1408,Hospital,Ahafo,Tano South,46,150,Yes,5.0989,-1.1817
+FAC-1409,Tano South Health Centre 1409,Health Centre,Ahafo,Tano South,0,45,Yes,10.7016,-1.7234
+FAC-1410,Tano South Polyclinic 1410,Polyclinic,Ahafo,Tano South,103,224,Yes,5.8355,0.3632
+FAC-1411,Tano South Clinic 1411,Clinic,Ahafo,Tano South,0,228,Yes,6.9033,-2.3386
+FAC-1412,Tano South Clinic 1412,Clinic,Ahafo,Tano South,0,106,Yes,9.1602,-0.6266
+FAC-1413,Tano South CHPS Compound 1413,CHPS Compound,Ahafo,Tano South,0,267,No,7.8477,-3.0939
+FAC-1414,Tano South Clinic 1414,Clinic,Ahafo,Tano South,0,62,Yes,6.124,-0.5234
+FAC-1415,Tano South Polyclinic 1415,Polyclinic,Ahafo,Tano South,93,74,Yes,8.0189,0.8866
+FAC-1416,Tano North Health Centre 1416,Health Centre,Ahafo,Tano North,0,240,No,8.4966,-2.0236
+FAC-1417,Tano North Clinic 1417,Clinic,Ahafo,Tano North,0,99,No,9.4135,0.7814
+FAC-1418,Tano North CHPS Compound 1418,CHPS Compound,Ahafo,Tano North,0,187,No,8.9112,-0.542
+FAC-1419,Tano North Clinic 1419,Clinic,Ahafo,Tano North,0,58,Yes,7.7096,-2.7265
+FAC-1420,Tano North Hospital 1420,Hospital,Ahafo,Tano North,154,258,Yes,9.9741,-1.6304
+FAC-1421,Asunafo North CHPS Compound 1421,CHPS Compound,Ahafo,Asunafo North,0,148,No,9.1967,0.5749
+FAC-1422,Asunafo North Health Centre 1422,Health Centre,Ahafo,Asunafo North,0,261,No,9.4237,-0.431
+FAC-1423,Asunafo North Hospital 1423,Hospital,Ahafo,Asunafo North,45,166,Yes,10.3094,0.0073
+FAC-1424,Asunafo North CHPS Compound 1424,CHPS Compound,Ahafo,Asunafo North,0,34,Yes,10.1356,0.4284
+FAC-1425,Asunafo South Clinic 1425,Clinic,Ahafo,Asunafo South,0,76,Yes,9.2434,0.7951
+FAC-1426,Asunafo South Hospital 1426,Hospital,Ahafo,Asunafo South,31,16,Yes,9.2278,-3.1366
+FAC-1427,Asunafo South CHPS Compound 1427,CHPS Compound,Ahafo,Asunafo South,0,56,Yes,4.7657,-1.112
+FAC-1428,Asunafo South Polyclinic 1428,Polyclinic,Ahafo,Asunafo South,5,263,No,10.6379,-3.0188
+FAC-1429,Asunafo South CHPS Compound 1429,CHPS Compound,Ahafo,Asunafo South,0,287,Yes,10.8524,-2.2523
+FAC-1430,Asunafo South Hospital 1430,Hospital,Ahafo,Asunafo South,48,17,Yes,8.2372,-0.7583
+FAC-1431,Asunafo South Health Centre 1431,Health Centre,Ahafo,Asunafo South,0,241,Yes,6.7802,0.5829
+FAC-1432,Asunafo South Clinic 1432,Clinic,Ahafo,Asunafo South,0,120,No,9.497,-0.3466
+FAC-1433,Asunafo South Hospital 1433,Hospital,Ahafo,Asunafo South,78,68,Yes,5.3983,0.7626
+FAC-1434,Asunafo South Polyclinic 1434,Polyclinic,Ahafo,Asunafo South,167,53,No,7.7617,-0.3699
+FAC-1435,Asutifi North Health Centre 1435,Health Centre,Ahafo,Asutifi North,0,90,Yes,7.5795,0.7502
+FAC-1436,Asutifi North CHPS Compound 1436,CHPS Compound,Ahafo,Asutifi North,0,103,No,5.5298,0.5064
+FAC-1437,Asutifi North Clinic 1437,Clinic,Ahafo,Asutifi North,0,230,Yes,9.4222,-0.9015
+FAC-1438,Asutifi North Clinic 1438,Clinic,Ahafo,Asutifi North,0,18,No,8.1024,-1.0433
+FAC-1439,Asutifi North CHPS Compound 1439,CHPS Compound,Ahafo,Asutifi North,0,154,No,9.763,-2.617
+FAC-1440,Asutifi North Health Centre 1440,Health Centre,Ahafo,Asutifi North,0,42,Yes,6.7754,1.0905
+FAC-1441,Asutifi North Health Centre 1441,Health Centre,Ahafo,Asutifi North,0,101,Yes,9.8511,0.6032
+FAC-1442,Asutifi North Health Centre 1442,Health Centre,Ahafo,Asutifi North,0,271,Yes,5.0727,1.088
+FAC-1443,Asutifi North Polyclinic 1443,Polyclinic,Ahafo,Asutifi North,76,192,No,7.3026,-2.6297
+FAC-1444,Asutifi North CHPS Compound 1444,CHPS Compound,Ahafo,Asutifi North,0,67,Yes,5.5588,-0.6116
+FAC-1445,Asutifi North Health Centre 1445,Health Centre,Ahafo,Asutifi North,0,209,No,9.3996,0.8053
+FAC-1446,Asutifi North Hospital 1446,Hospital,Ahafo,Asutifi North,86,84,Yes,6.9439,-0.1767
+FAC-1447,Sefwi Wiawso Polyclinic 1447,Polyclinic,Western North,Sefwi Wiawso,60,192,Yes,4.9978,-1.2596
+FAC-1448,Sefwi Wiawso CHPS Compound 1448,CHPS Compound,Western North,Sefwi Wiawso,0,258,Yes,5.0035,-1.4321
+FAC-1449,Sefwi Wiawso Polyclinic 1449,Polyclinic,Western North,Sefwi Wiawso,73,132,No,7.7588,-1.2528
+FAC-1450,Sefwi Wiawso Health Centre 1450,Health Centre,Western North,Sefwi Wiawso,0,200,No,7.6403,-3.2042
+FAC-1451,Bibiani Anwiaso Bekwai CHPS Compound 1451,CHPS Compound,Western North,Bibiani Anwiaso Bekwai,0,127,Yes,9.3442,0.2522
+FAC-1452,Bibiani Anwiaso Bekwai Polyclinic 1452,Polyclinic,Western North,Bibiani Anwiaso Bekwai,66,234,Yes,9.3324,-2.8854
+FAC-1453,Bibiani Anwiaso Bekwai Hospital 1453,Hospital,Western North,Bibiani Anwiaso Bekwai,65,53,Yes,7.2143,0.2449
+FAC-1454,Bibiani Anwiaso Bekwai Clinic 1454,Clinic,Western North,Bibiani Anwiaso Bekwai,0,173,Yes,10.9983,-1.1018
+FAC-1455,Bibiani Anwiaso Bekwai CHPS Compound 1455,CHPS Compound,Western North,Bibiani Anwiaso Bekwai,0,125,No,6.4221,0.0301
+FAC-1456,Juaboso Clinic 1456,Clinic,Western North,Juaboso,0,267,Yes,6.882,0.4854
+FAC-1457,Juaboso Clinic 1457,Clinic,Western North,Juaboso,0,155,Yes,5.3823,0.335
+FAC-1458,Juaboso Hospital 1458,Hospital,Western North,Juaboso,59,154,Yes,9.9173,-1.7936
+FAC-1459,Juaboso Clinic 1459,Clinic,Western North,Juaboso,0,252,No,5.9715,-0.9471
+FAC-1460,Juaboso Clinic 1460,Clinic,Western North,Juaboso,0,24,Yes,10.1709,-2.047
+FAC-1461,Juaboso Polyclinic 1461,Polyclinic,Western North,Juaboso,146,265,No,5.3863,-0.4718
+FAC-1462,Juaboso Clinic 1462,Clinic,Western North,Juaboso,0,69,No,4.7635,-3.2707
+FAC-1463,Juaboso Polyclinic 1463,Polyclinic,Western North,Juaboso,149,292,Yes,10.8733,-0.2517
+FAC-1464,Bodi Health Centre 1464,Health Centre,Western North,Bodi,0,209,Yes,6.9566,-3.1003
+FAC-1465,Bodi CHPS Compound 1465,CHPS Compound,Western North,Bodi,0,183,Yes,9.6329,-2.6983
+FAC-1466,Bodi Hospital 1466,Hospital,Western North,Bodi,163,86,Yes,6.06,-1.4431
+FAC-1467,Bodi Clinic 1467,Clinic,Western North,Bodi,0,157,Yes,7.2754,-0.9766
+FAC-1468,Bodi Polyclinic 1468,Polyclinic,Western North,Bodi,83,102,No,4.9847,-3.0208
+FAC-1469,Bodi CHPS Compound 1469,CHPS Compound,Western North,Bodi,0,269,Yes,9.094,0.7541
+FAC-1470,Bodi CHPS Compound 1470,CHPS Compound,Western North,Bodi,0,227,Yes,5.1067,-1.5019
+FAC-1471,Bodi Polyclinic 1471,Polyclinic,Western North,Bodi,78,299,Yes,9.8402,-2.1791
+FAC-1472,Bodi CHPS Compound 1472,CHPS Compound,Western North,Bodi,0,28,Yes,8.5733,-1.6401
+FAC-1473,Bia West Health Centre 1473,Health Centre,Western North,Bia West,0,130,Yes,4.9165,-2.2652
+FAC-1474,Bia West CHPS Compound 1474,CHPS Compound,Western North,Bia West,0,143,No,11.0418,-0.5234
+FAC-1475,Bia West Health Centre 1475,Health Centre,Western North,Bia West,0,78,Yes,10.0152,-2.6602
+FAC-1476,Bia West Health Centre 1476,Health Centre,Western North,Bia West,0,169,No,6.9413,-0.8945
+FAC-1477,Kadjebi Hospital 1477,Hospital,Oti,Kadjebi,162,286,No,10.9618,-1.259
+FAC-1478,Kadjebi CHPS Compound 1478,CHPS Compound,Oti,Kadjebi,0,223,Yes,10.708,-0.4801
+FAC-1479,Kadjebi Polyclinic 1479,Polyclinic,Oti,Kadjebi,10,30,Yes,6.7668,-0.65
+FAC-1480,Kadjebi CHPS Compound 1480,CHPS Compound,Oti,Kadjebi,0,106,No,10.8729,-1.9137
+FAC-1481,Kadjebi Polyclinic 1481,Polyclinic,Oti,Kadjebi,4,14,Yes,8.9171,0.3751
+FAC-1482,Kadjebi CHPS Compound 1482,CHPS Compound,Oti,Kadjebi,0,154,No,10.4138,-0.5345
+FAC-1483,Kadjebi Polyclinic 1483,Polyclinic,Oti,Kadjebi,150,70,Yes,8.6909,-1.6172
+FAC-1484,Kadjebi Clinic 1484,Clinic,Oti,Kadjebi,0,132,Yes,7.1542,-1.6708
+FAC-1485,Krachi East Health Centre 1485,Health Centre,Oti,Krachi East,0,109,Yes,11.0532,-2.2881
+FAC-1486,Krachi East Clinic 1486,Clinic,Oti,Krachi East,0,177,Yes,8.441,-0.1772
+FAC-1487,Krachi East Polyclinic 1487,Polyclinic,Oti,Krachi East,183,54,Yes,6.6725,-0.1211
+FAC-1488,Krachi East Polyclinic 1488,Polyclinic,Oti,Krachi East,182,127,Yes,8.669,-0.1026
+FAC-1489,Krachi East Clinic 1489,Clinic,Oti,Krachi East,0,294,No,7.3956,-2.8156
+FAC-1490,Krachi West Polyclinic 1490,Polyclinic,Oti,Krachi West,41,36,Yes,7.1268,-0.5664
+FAC-1491,Krachi West CHPS Compound 1491,CHPS Compound,Oti,Krachi West,0,120,No,10.1165,-1.3656
+FAC-1492,Krachi West Hospital 1492,Hospital,Oti,Krachi West,99,292,Yes,7.3003,-2.3213
+FAC-1493,Krachi West Polyclinic 1493,Polyclinic,Oti,Krachi West,33,249,Yes,8.2259,-2.3122
+FAC-1494,Krachi West CHPS Compound 1494,CHPS Compound,Oti,Krachi West,0,123,Yes,8.4446,-2.6302
+FAC-1495,Krachi West Hospital 1495,Hospital,Oti,Krachi West,97,128,Yes,6.6198,-0.3389
+FAC-1496,Krachi West CHPS Compound 1496,CHPS Compound,Oti,Krachi West,0,150,Yes,6.6123,-1.9657
+FAC-1497,Nkwanta South Polyclinic 1497,Polyclinic,Oti,Nkwanta South,167,261,Yes,5.9974,-0.0447
+FAC-1498,Nkwanta South Polyclinic 1498,Polyclinic,Oti,Nkwanta South,127,159,Yes,11.0895,-1.688
+FAC-1499,Nkwanta South Health Centre 1499,Health Centre,Oti,Nkwanta South,0,230,No,9.0813,-1.3561
+FAC-1500,Nkwanta South CHPS Compound 1500,CHPS Compound,Oti,Nkwanta South,0,79,Yes,6.9002,0.7179
+FAC-1501,Nkwanta South Polyclinic 1501,Polyclinic,Oti,Nkwanta South,79,214,No,8.0349,-2.3293
+FAC-1502,Nkwanta South Clinic 1502,Clinic,Oti,Nkwanta South,0,12,Yes,7.9367,0.8206
+FAC-1503,Nkwanta South Health Centre 1503,Health Centre,Oti,Nkwanta South,0,233,Yes,8.148,-2.0611
+FAC-1504,Nkwanta South Hospital 1504,Hospital,Oti,Nkwanta South,120,217,Yes,6.4582,-2.7044
+FAC-1505,Nkwanta South Clinic 1505,Clinic,Oti,Nkwanta South,0,132,No,6.3414,-1.9369
+FAC-1506,Nkwanta South Polyclinic 1506,Polyclinic,Oti,Nkwanta South,8,17,Yes,7.8403,0.1362
+FAC-1507,Nkwanta South Hospital 1507,Hospital,Oti,Nkwanta South,103,32,No,4.8812,-0.561
+FAC-1508,Nkwanta South Health Centre 1508,Health Centre,Oti,Nkwanta South,0,129,Yes,10.9789,-0.4294
+FAC-1509,Nkwanta North Polyclinic 1509,Polyclinic,Oti,Nkwanta North,104,147,Yes,9.264,-1.5187
+FAC-1510,Nkwanta North Health Centre 1510,Health Centre,Oti,Nkwanta North,0,264,Yes,7.4704,0.0572
+FAC-1511,Nkwanta North CHPS Compound 1511,CHPS Compound,Oti,Nkwanta North,0,283,Yes,8.7105,0.6771
+FAC-1512,Nkwanta North CHPS Compound 1512,CHPS Compound,Oti,Nkwanta North,0,102,Yes,7.3994,-0.8633
+FAC-1513,Nkwanta North Polyclinic 1513,Polyclinic,Oti,Nkwanta North,151,123,Yes,9.3752,-1.5948
+FAC-1514,Nkwanta North Clinic 1514,Clinic,Oti,Nkwanta North,0,53,Yes,8.6612,-1.9829
+FAC-1515,Nkwanta North Health Centre 1515,Health Centre,Oti,Nkwanta North,0,191,Yes,9.3914,-0.9907
+FAC-1516,Nkwanta North Health Centre 1516,Health Centre,Oti,Nkwanta North,0,228,No,4.7041,-0.9823
+FAC-1517,Damongo Health Centre 1517,Health Centre,Savannah,Damongo,0,280,No,6.6736,0.3997
+FAC-1518,Damongo Clinic 1518,Clinic,Savannah,Damongo,0,289,No,7.226,-0.0207
+FAC-1519,Damongo Health Centre 1519,Health Centre,Savannah,Damongo,0,212,No,10.93,-1.9073
+FAC-1520,Bole Polyclinic 1520,Polyclinic,Savannah,Bole,158,72,Yes,10.1465,-0.8574
+FAC-1521,Bole Hospital 1521,Hospital,Savannah,Bole,53,139,Yes,9.7248,-3.2323
+FAC-1522,Bole Health Centre 1522,Health Centre,Savannah,Bole,0,99,Yes,7.7022,-3.27
+FAC-1523,Bole Hospital 1523,Hospital,Savannah,Bole,133,200,Yes,7.053,0.4095
+FAC-1524,Bole Health Centre 1524,Health Centre,Savannah,Bole,0,47,Yes,6.7714,-1.0399
+FAC-1525,Bole Polyclinic 1525,Polyclinic,Savannah,Bole,113,138,Yes,10.4329,1.1714
+FAC-1526,Sawla-Tuna-Kalba Hospital 1526,Hospital,Savannah,Sawla-Tuna-Kalba,57,109,No,6.2546,-2.6271
+FAC-1527,Sawla-Tuna-Kalba CHPS Compound 1527,CHPS Compound,Savannah,Sawla-Tuna-Kalba,0,108,Yes,9.579,-3.1515
+FAC-1528,Sawla-Tuna-Kalba Hospital 1528,Hospital,Savannah,Sawla-Tuna-Kalba,183,199,Yes,9.9675,0.9143
+FAC-1529,Sawla-Tuna-Kalba Hospital 1529,Hospital,Savannah,Sawla-Tuna-Kalba,1,43,Yes,6.9917,-1.8948
+FAC-1530,Sawla-Tuna-Kalba CHPS Compound 1530,CHPS Compound,Savannah,Sawla-Tuna-Kalba,0,203,No,5.6171,-2.3691
+FAC-1531,West Gonja Health Centre 1531,Health Centre,Savannah,West Gonja,0,71,Yes,8.4898,-2.5209
+FAC-1532,West Gonja Polyclinic 1532,Polyclinic,Savannah,West Gonja,76,54,Yes,8.3088,-1.6961
+FAC-1533,West Gonja Polyclinic 1533,Polyclinic,Savannah,West Gonja,171,219,Yes,9.676,0.8714
+FAC-1534,West Gonja Clinic 1534,Clinic,Savannah,West Gonja,0,34,Yes,10.9328,-3.1633
+FAC-1535,West Gonja Clinic 1535,Clinic,Savannah,West Gonja,0,252,Yes,5.891,-2.3235
+FAC-1536,West Gonja Hospital 1536,Hospital,Savannah,West Gonja,200,268,No,4.7889,-2.1211
+FAC-1537,West Gonja CHPS Compound 1537,CHPS Compound,Savannah,West Gonja,0,26,Yes,10.9362,-3.0949
+FAC-1538,North Gonja Polyclinic 1538,Polyclinic,Savannah,North Gonja,55,238,Yes,8.8159,-1.6509
+FAC-1539,North Gonja Clinic 1539,Clinic,Savannah,North Gonja,0,260,Yes,10.5579,-1.9779
+FAC-1540,North Gonja Health Centre 1540,Health Centre,Savannah,North Gonja,0,83,Yes,6.0016,0.6502
+FAC-1541,North Gonja Clinic 1541,Clinic,Savannah,North Gonja,0,276,No,6.3838,-2.2124
+FAC-1542,North Gonja Hospital 1542,Hospital,Savannah,North Gonja,50,46,Yes,7.0599,0.9068
+FAC-1543,North Gonja Clinic 1543,Clinic,Savannah,North Gonja,0,164,Yes,4.8361,0.4789
+FAC-1544,Nalerigu CHPS Compound 1544,CHPS Compound,North East,Nalerigu,0,67,Yes,8.2334,-1.3494
+FAC-1545,Nalerigu Clinic 1545,Clinic,North East,Nalerigu,0,21,No,7.9384,-3.1128
+FAC-1546,Nalerigu CHPS Compound 1546,CHPS Compound,North East,Nalerigu,0,140,No,5.099,-2.3194
+FAC-1547,Nalerigu CHPS Compound 1547,CHPS Compound,North East,Nalerigu,0,276,Yes,6.9413,0.1731
+FAC-1548,Nalerigu Clinic 1548,Clinic,North East,Nalerigu,0,220,No,5.3604,-3.2611
+FAC-1549,Nalerigu CHPS Compound 1549,CHPS Compound,North East,Nalerigu,0,136,No,8.4239,-2.8778
+FAC-1550,Nalerigu Health Centre 1550,Health Centre,North East,Nalerigu,0,229,Yes,9.9884,-1.1232
+FAC-1551,Bunkpurugu-Nakpanduri Health Centre 1551,Health Centre,North East,Bunkpurugu-Nakpanduri,0,239,Yes,8.23,-0.3963
+FAC-1552,Bunkpurugu-Nakpanduri Hospital 1552,Hospital,North East,Bunkpurugu-Nakpanduri,22,69,Yes,8.9133,-0.4275
+FAC-1553,Bunkpurugu-Nakpanduri Hospital 1553,Hospital,North East,Bunkpurugu-Nakpanduri,66,218,Yes,9.7514,-2.5075
+FAC-1554,Bunkpurugu-Nakpanduri Polyclinic 1554,Polyclinic,North East,Bunkpurugu-Nakpanduri,170,274,Yes,10.2666,1.0052
+FAC-1555,Bunkpurugu-Nakpanduri CHPS Compound 1555,CHPS Compound,North East,Bunkpurugu-Nakpanduri,0,260,Yes,7.6248,-1.8185
+FAC-1556,Bunkpurugu-Nakpanduri Health Centre 1556,Health Centre,North East,Bunkpurugu-Nakpanduri,0,7,No,5.5565,0.5348
+FAC-1557,Bunkpurugu-Nakpanduri Clinic 1557,Clinic,North East,Bunkpurugu-Nakpanduri,0,154,No,9.602,-1.8319
+FAC-1558,Bunkpurugu-Nakpanduri Polyclinic 1558,Polyclinic,North East,Bunkpurugu-Nakpanduri,15,114,Yes,4.8742,-0.4511
+FAC-1559,Bunkpurugu-Nakpanduri Health Centre 1559,Health Centre,North East,Bunkpurugu-Nakpanduri,0,118,Yes,10.6846,-0.1393
+FAC-1560,Bunkpurugu-Nakpanduri Polyclinic 1560,Polyclinic,North East,Bunkpurugu-Nakpanduri,73,246,Yes,9.9407,-1.871
+FAC-1561,Mamprugu Moagduri Polyclinic 1561,Polyclinic,North East,Mamprugu Moagduri,59,266,No,10.2782,0.6127
+FAC-1562,Mamprugu Moagduri Hospital 1562,Hospital,North East,Mamprugu Moagduri,174,268,Yes,4.8032,-2.2255
+FAC-1563,Mamprugu Moagduri CHPS Compound 1563,CHPS Compound,North East,Mamprugu Moagduri,0,63,Yes,11.0054,-0.6408
+FAC-1564,Mamprugu Moagduri Polyclinic 1564,Polyclinic,North East,Mamprugu Moagduri,17,62,No,8.58,-0.8072
+FAC-1565,Mamprugu Moagduri Polyclinic 1565,Polyclinic,North East,Mamprugu Moagduri,165,155,Yes,4.7739,-2.4891
+FAC-1566,Mamprugu Moagduri Polyclinic 1566,Polyclinic,North East,Mamprugu Moagduri,166,52,Yes,5.662,-3.252
+FAC-1567,Mamprugu Moagduri Hospital 1567,Hospital,North East,Mamprugu Moagduri,67,26,Yes,5.5274,-2.1738
+FAC-1568,Mamprugu Moagduri Hospital 1568,Hospital,North East,Mamprugu Moagduri,123,126,Yes,10.5585,-0.4863
+FAC-1569,Mamprugu Moagduri CHPS Compound 1569,CHPS Compound,North East,Mamprugu Moagduri,0,136,Yes,9.2728,-1.1521
+FAC-1570,Mamprugu Moagduri Health Centre 1570,Health Centre,North East,Mamprugu Moagduri,0,178,No,8.4933,-1.013
+FAC-1571,Mamprugu Moagduri Polyclinic 1571,Polyclinic,North East,Mamprugu Moagduri,168,73,Yes,7.4324,-1.0236
+FAC-1572,Mamprugu Moagduri Clinic 1572,Clinic,North East,Mamprugu Moagduri,0,33,Yes,10.5732,-0.8648
+FAC-1573,East Mamprusi Clinic 1573,Clinic,North East,East Mamprusi,0,88,No,4.9917,-2.6862
+FAC-1574,East Mamprusi Clinic 1574,Clinic,North East,East Mamprusi,0,75,Yes,7.708,-3.1949
+FAC-1575,East Mamprusi Clinic 1575,Clinic,North East,East Mamprusi,0,73,Yes,7.4976,-0.2537
+FAC-1576,East Mamprusi Clinic 1576,Clinic,North East,East Mamprusi,0,30,Yes,7.5066,-1.2034
+FAC-1577,East Mamprusi CHPS Compound 1577,CHPS Compound,North East,East Mamprusi,0,246,Yes,8.2914,-1.8386
+FAC-1578,East Mamprusi CHPS Compound 1578,CHPS Compound,North East,East Mamprusi,0,220,No,4.8422,-2.8221
+FAC-1579,East Mamprusi Health Centre 1579,Health Centre,North East,East Mamprusi,0,194,No,4.8283,-3.206
+FAC-1580,East Mamprusi Clinic 1580,Clinic,North East,East Mamprusi,0,194,Yes,6.059,-1.3776
+FAC-1581,East Mamprusi CHPS Compound 1581,CHPS Compound,North East,East Mamprusi,0,265,Yes,9.0539,0.7306
+FAC-1582,Chereponi Hospital 1582,Hospital,North East,Chereponi,73,85,No,10.0927,-1.0379
+FAC-1583,Chereponi Hospital 1583,Hospital,North East,Chereponi,9,253,Yes,6.0448,-1.6259
+FAC-1584,Chereponi Hospital 1584,Hospital,North East,Chereponi,37,7,Yes,9.6261,0.9408
+FAC-1585,Chereponi Polyclinic 1585,Polyclinic,North East,Chereponi,133,110,Yes,5.9965,0.4174
+FAC-1586,Chereponi Hospital 1586,Hospital,North East,Chereponi,94,150,Yes,10.15,-1.5871
+FAC-1587,Chereponi Hospital 1587,Hospital,North East,Chereponi,166,198,Yes,8.8854,-0.4908
+FAC-1588,Chereponi Hospital 1588,Hospital,North East,Chereponi,45,17,Yes,6.5723,0.6514
+FAC-1589,Chereponi Hospital 1589,Hospital,North East,Chereponi,198,153,Yes,5.0025,0.7051
+FAC-1590,Chereponi CHPS Compound 1590,CHPS Compound,North East,Chereponi,0,135,No,8.2867,-1.2587
